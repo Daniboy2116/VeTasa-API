@@ -181,7 +181,7 @@
   },
   {
     "id": 0,
-    "date": "2026-12-25 13:00",
+    "date": "2026-12-25 18:00",
     "rateType": "BCV_USD",
     "rateValue": 948.9664
   },
@@ -367,7 +367,7 @@
   },
   {
     "id": 0,
-    "date": "2026-12-25 13:00",
+    "date": "2026-12-25 18:00",
     "rateType": "BCV_EUR",
     "rateValue": 1015.76414489
   },
@@ -547,10 +547,10 @@
   },
   {
     "id": 0,
-    "date": "2026-12-25 13:00",
+    "date": "2026-12-25 18:00",
     "rateType": "BINANCE_USDT",
-    "rateValue": 1122.09,
-    "buyRate": 1122.66,
-    "sellRate": 1121.53
+    "rateValue": 1113.67,
+    "buyRate": 1113.57,
+    "sellRate": 1113.77
   }
 ]
